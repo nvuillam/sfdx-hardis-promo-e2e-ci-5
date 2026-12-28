@@ -1,0 +1,4 @@
+branchName: preprod
+level: 90
+mergeTargets:
+  - main

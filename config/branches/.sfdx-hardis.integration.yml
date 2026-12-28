@@ -1,0 +1,4 @@
+branchName: integration
+level: 10
+mergeTargets:
+  - uat

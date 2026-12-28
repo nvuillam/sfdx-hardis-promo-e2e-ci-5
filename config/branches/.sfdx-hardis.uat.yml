@@ -1,0 +1,4 @@
+branchName: uat
+level: 20
+mergeTargets:
+  - preprod
