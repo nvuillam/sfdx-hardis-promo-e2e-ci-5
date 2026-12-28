@@ -12,3 +12,4 @@ allowedPromotionSteps:
     target: main
 enableDeploymentApexTestClasses: true
 enableDeltaDeploymentBetweenMajorBranches: true
+failValidationOnPendingManualActions: true

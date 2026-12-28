@@ -2,3 +2,5 @@ branchName: uat
 level: 20
 mergeTargets:
   - preprod
+targetUsername: nicolas.vuillamy.c8024b5deb9f@agentforce.com
+instanceUrl: https://orgfarm-1a540d6ff8-dev-ed.develop.my.salesforce.com
