@@ -1,0 +1,7 @@
+commandsPostDeploy:
+  - id: e2e-shared-8
+    label: E2E shared step of PR 8
+    type: command
+    command: >-
+      node -e "require('fs').appendFileSync('e2e-identical-count.txt','r')"
+    context: process-deployment-only
