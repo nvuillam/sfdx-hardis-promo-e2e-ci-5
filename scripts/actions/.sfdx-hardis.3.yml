@@ -1,0 +1,6 @@
+commandsPreDeploy:
+  - id: e2e-gate-3
+    label: E2E pre-deploy manual of PR 3
+    type: manual
+    parameters:
+      instructions: Nothing to do in the org, mark it as done.
